@@ -1,0 +1,13 @@
+{
+    "guid": "com.recon.example.mechanic",
+    "name": "Mechanic Trader",
+    "version": "1.0.0",
+    "author": "Reconstruction",
+    "description": "Adds Mechanic into ARP",
+    "side": "both",
+    "required": false,
+    "restart": false,
+    "apiVersion": 2,
+    "loadOrder": 0,
+    "dependencies": []
+}

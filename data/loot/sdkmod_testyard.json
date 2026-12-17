@@ -1,0 +1,130 @@
+{
+	"location": "sdkmod_testyard",
+	"rules": {
+		"source": "tables",
+		"pointChance": 0.6
+	},
+	"containers": [
+		{
+			"id": "sdkmod_testyard_container_1_af9d0c",
+			"template": "578f87a3245977356274f2cb"
+		}
+	],
+	"points": [
+		{
+			"id": "LootPoint",
+			"position": [
+				-4,
+				0.05,
+				-20
+			],
+			"rotation": [
+				0,
+				0,
+				0
+			],
+			"isStatic": false,
+			"isContainer": false,
+			"rarity": 0,
+			"include": [],
+			"exclude": []
+		},
+		{
+			"id": "LootPoint_01",
+			"position": [
+				3,
+				0.05,
+				-14
+			],
+			"rotation": [
+				0,
+				0,
+				0
+			],
+			"isStatic": false,
+			"isContainer": false,
+			"rarity": 0,
+			"include": [],
+			"exclude": [],
+			"items": [
+				{
+					"id": "544fb45d4bdc2dee738b4568",
+					"name": "Salewa",
+					"weight": 1,
+					"count": [
+						1,
+						1
+					]
+				},
+				{
+					"id": "560d5e524bdc2d25448b4571",
+					"name": "12x70 buckshot",
+					"weight": 1,
+					"count": [
+						20,
+						20
+					]
+				}
+			]
+		}
+	],
+	"exits": [
+		{
+			"name": "Exit_Hole",
+			"center": [
+				12,
+				1.5,
+				-20
+			],
+			"size": [
+				8,
+				3,
+				4
+			],
+			"rotation": [
+				0,
+				0,
+				0,
+				1
+			]
+		},
+		{
+			"name": "Exit_South",
+			"center": [
+				0,
+				1.5,
+				-60
+			],
+			"size": [
+				8,
+				3,
+				4
+			],
+			"rotation": [
+				0,
+				0,
+				0,
+				1
+			]
+		},
+		{
+			"name": "Exit_North",
+			"center": [
+				0,
+				1.5,
+				40
+			],
+			"size": [
+				8,
+				3,
+				4
+			],
+			"rotation": [
+				0,
+				0,
+				0,
+				1
+			]
+		}
+	]
+}
