@@ -1,0 +1,107 @@
+{
+	"_id": "6b23704a8b40750eb8d35793",
+	"traderId": "6b235e802c00d3499bed1140",
+	"name": "Sharpshooter",
+	"description": "Hello there mercenary, Ive got a bit of an odd job for you. Theres been a few of those scavs stealing some of my clients' dead drops in Factory. I want you to take them out.\nDo it clean and don't let them see your face. You're going to be around here more often, I dont want any of their friends to know your face and trace this back to me. I'll give you a gun and a face cover. Tell me once you're done.\n",
+	"image": "sharpshooter",
+	"type": "Elimination",
+	"isKey": true,
+	"rewards": {
+		"Started": [
+			{
+				"type": "Item",
+				"target": "6b23725b8b40750eb8d35799",
+				"value": 1,
+				"items": [
+					{
+						"_id": "6b23725b8b40750eb8d35799",
+						"_tpl": "5bfd297f0db834001a669119"
+					}
+				]
+			},
+			{
+				"type": "Item",
+				"target": "6b2372678b40750eb8d3579a",
+				"value": 1,
+				"items": [
+					{
+						"_id": "6b2372678b40750eb8d3579a",
+						"_tpl": "59e77a2386f7742ee578960a",
+						"upd": {
+							"StackObjectsCount": 15
+						}
+					}
+				]
+			},
+			{
+				"type": "Item",
+				"target": "6b23727a8b40750eb8d3579b",
+				"value": 1,
+				"items": [
+					{
+						"_id": "6b23727a8b40750eb8d3579b",
+						"_tpl": "572b7f1624597762ae139822"
+					}
+				]
+			}
+		],
+		"Success": [
+			{
+				"type": "TraderStanding",
+				"target": "",
+				"value": 0.029999999329447746
+			}
+		],
+		"Fail": []
+	},
+	"conditions": {
+		"AvailableForStart": [
+			{
+				"_parent": "Quest",
+				"_props": {
+					"id": "6b2371f08b40750eb8d35794",
+					"target": "6a1f00000000000000000001",
+					"status": "Success",
+					"value": 1,
+					"compareMethod": ">="
+				}
+			}
+		],
+		"AvailableForFinish": [
+			{
+				"_parent": "CounterCreator",
+				"_props": {
+					"id": "6b23720d8b40750eb8d35795",
+					"description": "Kill 4 Scavs on Factory",
+					"value": 4,
+					"type": "Elimination",
+					"counter": {
+						"id": "6b23720d8b40750eb8d35796",
+						"conditions": [
+							{
+								"_parent": "Kills",
+								"_props": {
+									"id": "6b23720d8b40750eb8d35797",
+									"target": "Savage",
+									"value": 1,
+									"compareMethod": ">="
+								}
+							},
+							{
+								"_parent": "Location",
+								"_props": {
+									"id": "6b2372188b40750eb8d35798",
+									"target": "factory4"
+								}
+							}
+						]
+					}
+				}
+			}
+		],
+		"Fail": []
+	},
+	"_server": {
+		"handOverItems": false
+	}
+}

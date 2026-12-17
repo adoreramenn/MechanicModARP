@@ -1,0 +1,151 @@
+{
+	"_id": "6b245d9c55ba988207477e17",
+	"traderId": "6b235e802c00d3499bed1140",
+	"name": "Gunsmith - HK MP5",
+	"description": "Hey there mercenary, I've got a job for you. I've recently gotten all the parts in to kit out this MP5, but I don't have enough time to build and test it. Here's where you come in, I will give you all of the parts to build it and then you'll kill 5 people with it, so I know it works. Once you're done, give the gun back to me and I'll pay you a large sum. If you lose it though, you owe me.",
+	"image": "/files/quest/icon/debut.jpg",
+	"type": "Completion",
+	"isKey": true,
+	"rewards": {
+		"Started": [
+			{
+				"type": "Item",
+				"target": "6b24676c55ba988207477e26",
+				"value": 1,
+				"items": [
+					{
+						"_id": "6b24676c55ba988207477e26",
+						"_tpl": "5926bb2186f7744b1c6c6e60"
+					}
+				]
+			},
+			{
+				"type": "Item",
+				"target": "6b2469b655ba988207477e29",
+				"value": 1,
+				"items": [
+					{
+						"_id": "6b2469b655ba988207477e29",
+						"_tpl": "5926d33d86f77410de68ebc0"
+					}
+				]
+			},
+			{
+				"type": "Item",
+				"target": "6b2469c355ba988207477e2a",
+				"value": 1,
+				"items": [
+					{
+						"_id": "6b2469c355ba988207477e2a",
+						"_tpl": "5926d33d86f77410de68ebc0"
+					}
+				]
+			},
+			{
+				"type": "Item",
+				"target": "6b2469f255ba988207477e2b",
+				"value": 1,
+				"items": [
+					{
+						"_id": "6b2469f255ba988207477e2b",
+						"_tpl": "5a966ec8a2750c00171b3f36"
+					}
+				]
+			},
+			{
+				"type": "Item",
+				"target": "6b246a4555ba988207477e2c",
+				"value": 1,
+				"items": [
+					{
+						"_id": "6b246a4555ba988207477e2c",
+						"_tpl": "560d3b2d4bdc2d773f8b4573"
+					}
+				]
+			}
+		],
+		"Success": [
+			{
+				"type": "Item",
+				"target": "6b24679e55ba988207477e27",
+				"value": 25000,
+				"items": [
+					{
+						"_id": "6b24679e55ba988207477e27",
+						"_tpl": "5449016a4bdc2d6f028b456f",
+						"upd": {
+							"StackObjectsCount": 1
+						}
+					}
+				]
+			}
+		],
+		"Fail": []
+	},
+	"conditions": {
+		"AvailableForStart": [
+			{
+				"_parent": "Quest",
+				"_props": {
+					"id": "6b24630455ba988207477e18",
+					"target": "6b2361082c00d3499bed1142",
+					"status": "Success",
+					"value": 1,
+					"compareMethod": ">="
+				}
+			},
+			{
+				"_parent": "TraderStanding",
+				"_props": {
+					"id": "6b24632755ba988207477e1a",
+					"target": "6b235e802c00d3499bed1140",
+					"value": 2,
+					"compareMethod": ">="
+				}
+			}
+		],
+		"AvailableForFinish": [
+			{
+				"_parent": "HandoverItem",
+				"_props": {
+					"id": "6b24633c55ba988207477e1b",
+					"description": "Hand Over HK MP5 ",
+					"target": "5926bb2186f7744b1c6c6e60",
+					"value": 1
+				}
+			},
+			{
+				"_parent": "StatisticsCounter",
+				"_props": {
+					"id": "6b24636b55ba988207477e1c",
+					"description": "Kill 5 People with HK MP5",
+					"target": "KilledWithSmg",
+					"value": 5,
+					"compareMethod": ">="
+				}
+			}
+		],
+		"Fail": [
+			{
+				"_parent": "QuestTime",
+				"_props": {
+					"id": "6b246a6655ba988207477e2d",
+					"value": 7200
+				}
+			},
+			{
+				"_parent": "SellItemToTrader",
+				"_props": {
+					"id": "6b24647b55ba988207477e21",
+					"description": "",
+					"target": "5926bb2186f7744b1c6c6e60",
+					"value": 1,
+					"trader": "54cb50c76803fa8b248b4571"
+				}
+			}
+		]
+	},
+	"_server": {
+		"handOverItems": false
+	}
+}
