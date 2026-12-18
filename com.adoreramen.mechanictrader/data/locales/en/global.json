@@ -1,0 +1,46 @@
+{
+  "templates": {
+    "node_6b8e0c0de0a1e0c0de0000a1": {
+      "Name": "SDK example box",
+      "ShortName": "SDK box",
+      "Description": "An item made with the Recon Modding SDK: its own model (a box) built into the mod."
+    }
+  },
+  "locations": {
+    "node_sdkmod_testyard": {
+      "Name": "Test Yard",
+      "Description": "A yard made with the Recon Modding SDK.",
+      "pic": {
+        "path": "CONTENT/banners/SYS1.jpg",
+        "rcid": ""
+      },
+      "banners": {
+        "node_55f2d4884bdc2d0b288b46b7": {
+          "name": "United Security",
+          "description": "The USEC private military company was established in 1999 after merger of two companies: KerniSEC and Safe Sea. In 2004, an agent of Terra Group international holding made contact with USEC, which have consecutively become, essentially, a private army of the holding, with offices all around the world and over 7500 strong of staff.",
+          "pic": {
+            "path": "CONTENT/banners/SYS1.jpg",
+            "rcid": ""
+          }
+        },
+        "55f2d4884bdc2d0b288b46b7": {
+          "name": "BEAR",
+          "description": "The BEAR private military company was established by a secret decree of the Russian Federation Government as a countermeasure against illegal activities of the Terra Group in the Russian territory.",
+          "pic": {
+            "path": "CONTENT/banners/SYS1.jpg",
+            "rcid": ""
+          }
+        }
+      }
+    }
+  },
+  "trading": {
+    "node_6b235e802c00d3499bed1140": {
+      "Nickname": "Mechanic",
+      "FirstName": "Sergey",
+      "FullName": "Sergey Arsenyevich Samoylov",
+      "Location": "Tarkov",
+      "Description": "A former chemical plant foreman, who from the very beginning of the conflict took to weapon modification, repairs, and maintenance of complex equipment and technology. He prefers clandestine solo living and operates discreetly, while placing complicated and challenging tasks above all else.\r\n\rDespite the difficult situation in the region, he retained access to the \"mainland\" via the Internet and satellite communications. He has accounts in foreign banks, and, if desired, he could easily get out of Tarkov.\r\n\rEveryone in the city trusts him, even Scavs perceive him as a useful person who can help with establishing network communications in the conditions of complete destruction and blockade of the city. His main motivation for being in the region is his favorite craft."
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+    "guid": "com.adoreramen.mechanictrader",
+    "name": "Mechanic Trader",
+    "version": "1.0.0",
+    "author": "adore_ramen",
+    "description": "Adds Mechanic and Jaeger into Alpha Restoration Project",
+    "side": "server",
+    "required": false,
+    "restart": false,
+    "apiVersion": 2,
+    "loadOrder": 0,
+    "dependencies": []
+}

@@ -1,0 +1,101 @@
+{
+	"err": 0,
+	"errmsg": null,
+	"data": {
+		"_id": "6b235e802c00d3499bed1140",
+		"listOrder": 60,
+		"working": true,
+		"name": "6b235e802c00d3499bed1140",
+		"surname": "6b235e802c00d3499bed1140",
+		"nickname": "6b235e802c00d3499bed1140",
+		"location": "6b235e802c00d3499bed1140",
+		"avatar": "files/trader/avatar/6b235e802c00d3499bed1140.png",
+		"balance_rub": 150000,
+		"balance_dol": 1000,
+		"balance_eur": 500,
+		"display": true,
+		"discount": 0,
+		"discount_end": 0,
+		"buyer_up": true,
+		"currency": "RUB",
+		"supply_next_time": 1551040000,
+		"repair": {
+			"availability": true,
+			"quality": "1",
+			"excluded_id_list": [],
+			"excluded_category": [],
+			"currency": "5449016a4bdc2d6f028b456f",
+			"currency_coefficient": 0.37,
+			"price_rate": 300
+		},
+		"insurance": {
+			"availability": false,
+			"min_payment": 0,
+			"min_return_hour": 24,
+			"max_return_hour": 36,
+			"max_storage_time": 72,
+			"excluded_category": []
+		},
+		"standing": {
+			"level": 1,
+			"standing": 0,
+			"sales_sum": 0,
+			"next_level": {
+				"min_level": 15,
+				"min_sales_sum": 1500000,
+				"min_standing": 0
+			}
+		},
+		"gridHeight": 100,
+		"loyalty": {
+			"currentLevel": 1,
+			"currentStanding": 0,
+			"currentSalesSum": 0,
+			"loyaltyLevels": {
+				"0": {
+					"minLevel": 1,
+					"minSalesSum": 0,
+					"minStanding": 0
+				},
+				"1": {
+					"minLevel": 12,
+					"minSalesSum": 250000,
+					"minStanding": 0.059999998658895493
+				},
+				"2": {
+					"minLevel": 16,
+					"minSalesSum": 1000000,
+					"minStanding": 0.10000000149011612
+				},
+				"3": {
+					"minLevel": 20,
+					"minSalesSum": 2000000,
+					"minStanding": 0.20000000298023224
+				}
+			}
+		},
+		"sell_category": [
+			"5447b5fc4bdc2d87278b4567",
+			"5447b5f14bdc2d61278b4567",
+			"55818add4bdc2d5b648b456f",
+			"5485a8684bdc2da71d8b4567",
+			"543be5cb4bdc2deb348b4568",
+			"555ef6e44bdc2de9068b457e",
+			"550aa4af4bdc2dd4348b456e",
+			"5447e1d04bdc2dff2f8b4567",
+			"55818b014bdc2ddc698b456b",
+			"55818afb4bdc2dde698b456d",
+			"5448eb774bdc2d0a728b4567",
+			"5447bedf4bdc2d87278b4568",
+			"55818a104bdc2db9688b4569",
+			"55818ac54bdc2d5b648b456e",
+			"5447bed64bdc2d97278b4568",
+			"5447b6194bdc2d67278b4567",
+			"5447b5cf4bdc2d65278b4567",
+			"55818a684bdc2ddd698b456d",
+			"55818ae44bdc2dde698b456c",
+			"5448fe394bdc2d0d028b456c",
+			"55818b224bdc2dde698b456f"
+		]
+	}
+}

@@ -1,0 +1,28 @@
+{
+  "6b2361082c00d3499bed1142": {
+    "name": "Introduction",
+    "description": "Hey there mercenary, I've been waiting for you. Just a couple of hours ago, Prapor contacted me and informed me that you are quite the able assistant.\r I can't just take his word for it however, you need to prove yourself to me. Good news for you, I've got some work lined up for you. \r Some of these scavs have never cared for a gun in their lives, I've been getting a ton sent in for repair, thing is, I dont have enough parts for all of these guns.\r I want you to collect 3 MR-133 Shotguns for me. This work won't be in vain however, I've got quite the payout planned for you if you can complete this. \r I don't care how you get these guns, just don't keep me waiting.",
+    "conditions": {
+      "6b2364252c00d3499bed1145": "Hand over 3 MR-133 Shotguns"
+    }
+  },
+  "6b23704a8b40750eb8d35793": {
+    "name": "Sharpshooter",
+    "description": "Hello there mercenary, Ive got a bit of an odd job for you. Theres been a few of those scavs stealing some of my clients' dead drops in Factory. I want you to take them out.\nDo it clean and don't let them see your face. You're going to be around here more often, I dont want any of their friends to know your face and trace this back to me. I'll give you a gun and a face cover. Tell me once you're done.\n",
+    "conditions": {
+      "6b23720d8b40750eb8d35795": "Kill 4 Scavs on Factory",
+      "6b2373b18b40750eb8d3579c": ""
+    }
+  },
+  "6b245d9c55ba988207477e17": {
+    "name": "Gunsmith - HK MP5",
+    "description": "Hey there mercenary, I've got a job for you. I've recently gotten all the parts in to kit out this MP5, but I don't have enough time to build and test it. Here's where you come in, I will give you all of the parts to build it and then you'll kill 5 people with it, so I know it works. Once you're done, give the gun back to me and I'll pay you a large sum. If you lose it though, you owe me.",
+    "conditions": {
+      "6b24633c55ba988207477e1b": "Hand Over HK MP5 ",
+      "6b24636b55ba988207477e1c": "Kill 5 People with HK MP5",
+      "6b24643b55ba988207477e1e": "",
+      "6b24647b55ba988207477e21": "",
+      "6b24653055ba988207477e23": ""
+    }
+  }
+}
